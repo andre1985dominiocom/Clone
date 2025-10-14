@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --body-color: green;
+    --header-color: black;
+    --aside-color: red;
+    --main-color: gray;
+    --footer-color: yellow; 
+}
+
+body {
+    background-color: var(--body-color);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header {
+    background-color: var(--header-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+aside {
+    background-color: var(--aside-color);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
